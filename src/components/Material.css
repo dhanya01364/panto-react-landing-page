@@ -1,0 +1,46 @@
+.material {
+  padding: 80px 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.material-label {
+  color: #e58411;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.material-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.material-desc {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.material-btn {
+  padding: 10px 25px;
+  background-color: #e58411;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .material {
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .material-title {
+    font-size: 28px;
+  }
+}
